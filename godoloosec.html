@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>God Oloo Mixed Secondary School | Holistic Excellence</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      color: #0a3d62;
+    }
+    .bg-teal-gradient {
+      background: linear-gradient(135deg, #0a3d62 0%, #1a6e8c 100%);
+    }
+    .bg-maroon {
+      background-color: #800000;
+    }
+    .text-teal {
+      color: #0a3d62;
+    }
+    .text-maroon {
+      color: #800000;
+    }
+    .border-maroon {
+      border-color: #800000;
+    }
+    .shadow-soft {
+      box-shadow: 0 10px 30px rgba(10, 61, 98, 0.08);
+    }
+    .btn-primary {
+      background: linear-gradient(to right, #0a3d62, #1a6e8c);
+      color: white;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      display: inline-block;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px rgba(10, 61, 98, 0.2);
+    }
+    .btn-secondary {
+      background-color: #800000;
+      color: white;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      display: inline-block;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .btn-secondary:hover {
+      background-color: #9a0000;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px rgba(128, 0, 0, 0.2);
+    }
+    .section-padding {
+      padding: 80px 0;
+    }
+    .hero-height {
+      min-height: 85vh;
+    }
+    .nav-scrolled {
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+    .image-hover-zoom {
+      overflow: hidden;
+      border-radius: 12px;
+    }
+    .image-hover-zoom img {
+      transition: transform 0.7s ease;
+    }
+    .image-hover-zoom:hover img {
+      transform: scale(1.05);
+    }
+    .pathway-card {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border-top: 4px solid #0a3d62;
+    }
+    .pathway-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(10, 61, 98, 0.15);
+    }
+    .facility-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: #0a3d62;
+      font-size: 1.8rem;
+    }
+    .contact-info-item {
+      transition: transform 0.3s ease;
+    }
+    .contact-info-item:hover {
+      transform: translateX(10px);
+    }
+    .footer {
+      background: linear-gradient(135deg, #0a3d62 0%, #083354 100%);
+      color: #f1f1f1;
+    }
+    .social-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      margin-right: 10px;
+      transition: all 0.3s ease;
+    }
+    .social-icon:hover {
+      background-color: #800000;
+      transform: translateY(-5px);
+    }
+    @media (max-width: 768px) {
+      .hero-height {
+        min-height: 70vh;
+      }
+      .section-padding {
+        padding: 60px 0;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white">
+<!-- Navigation -->
+<header class="fixed w-full z-50 transition-all duration-300" id="navbar">
+  <div class="container mx-auto px-6 py-4">
+    <div class="flex justify-between items-center">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 rounded-full bg-teal-gradient flex items-center justify-center text-white font-bold text-2xl mr-3">GO</div>
+        <div>
+          <h1 class="text-xl font-bold text-teal">God Oloo Mixed</h1>
+          <p class="text-xs text-gray-600">Secondary School</p>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#home" class="font-medium text-gray-700 hover:text-teal transition">Home</a>
+        <a href="#about" class="font-medium text-gray-700 hover:text-teal transition">About Us</a>
+        <a href="#academics" class="font-medium text-gray-700 hover:text-teal transition">Academics</a>
+        <a href="#facilities" class="font-medium text-gray-700 hover:text-teal transition">Facilities</a>
+        <a href="#contact" class="font-medium text-gray-700 hover:text-teal transition">Contact</a>
+        <a href="#enroll" class="btn-primary text-sm">Enroll Now</a>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <button id="mobile-menu-button" class="md:hidden text-teal text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div id="mobile-menu" class="md:hidden hidden mt-4 py-4 border-t border-gray-200">
+      <div class="flex flex-col space-y-4">
+        <a href="#home" class="font-medium text-gray-700 hover:text-teal transition">Home</a>
+        <a href="#about" class="font-medium text-gray-700 hover:text-teal transition">About Us</a>
+        <a href="#academics" class="font-medium text-gray-700 hover:text-teal transition">Academics</a>
+        <a href="#facilities" class="font-medium text-gray-700 hover:text-teal transition">Facilities</a>
+        <a href="#contact" class="font-medium text-gray-700 hover:text-teal transition">Contact</a>
+        <a href="#enroll" class="btn-primary text-sm inline-block text-center">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero-height flex items-center relative pt-20 overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <div class="absolute inset-0 bg-teal-gradient opacity-90"></div>
+    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="African students in a classroom" class="w-full h-full object-cover">
+  </div>
+  <div class="container mx-auto px-6 relative z-10 text-white">
+    <div class="max-w-3xl">
+      <h1 class="text-5xl font-bold mb-6 leading-tight">Empowering Minds, Shaping Futures at God Oloo Mixed Secondary School</h1>
+      <p class="text-xl mb-10 opacity-90">A premier institution in Gwassi South, Homa Bay County, Kenya, committed to holistic excellence and the development of future leaders.</p>
+      <a href="#enroll" class="btn-secondary">Enroll Now</a>
+    </div>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-white to-transparent"></div>
+</section>
+
+<!-- About Us Section -->
+<section id="about" class="section-padding bg-gray-50">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">About Our Institution</h2>
+      <div class="w-24 h-1 bg-maroon mx-auto mb-6"></div>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">Located in the heart of Gwassi South, Homa Bay County, we are a distinguished Mixed Day and Boarding school dedicated to nurturing academic prowess, moral integrity, and social responsibility.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="image-hover-zoom">
+        <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Students in discussion" class="rounded-2xl shadow-soft w-full">
+      </div>
+      <div>
+        <h3 class="text-3xl font-bold mb-6">Our Mission & Vision</h3>
+        <p class="mb-6 text-gray-700">We strive to provide a transformative educational experience that equips students with the knowledge, skills, and character needed to excel in a dynamic world. Our vision is to be the leading center of academic excellence and holistic development in the region.</p>
+        <div class="space-y-4">
+          <div class="flex items-start">
+            <div class="text-teal mr-4 mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+            <p><strong>C3 Classification:</strong> Recognized for our high standards in curriculum delivery and student performance.</p>
+          </div>
+          <div class="flex items-start">
+            <div class="text-teal mr-4 mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+            <p><strong>Competency Based Education (CBE):</strong> We focus on developing practical skills and competencies beyond theoretical knowledge.</p>
+          </div>
+          <div class="flex items-start">
+            <div class="text-teal mr-4 mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+            <p><strong>Holistic Approach:</strong> Balancing academics with co-curricular activities, leadership training, and community service.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Academic Excellence Section -->
+<section id="academics" class="section-padding">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">Academic Excellence</h2>
+      <div class="w-24 h-1 bg-maroon mx-auto mb-6"></div>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">Our curriculum is designed to cater to diverse talents and aspirations through two specialized pathways, ensuring every student finds their passion and purpose.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 mb-16">
+      <!-- STEM Pathway -->
+      <div class="pathway-card bg-white p-8 rounded-2xl shadow-soft">
+        <div class="text-center mb-6">
+          <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-blue-50 text-teal text-2xl mb-4">
+            <i class="fas fa-atom"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">STEM Pathway</h3>
+          <p class="text-gray-600">Science, Technology, Engineering, and Mathematics</p>
+        </div>
+        <p class="mb-6 text-gray-700">Our STEM program is designed to foster innovation, critical thinking, and problem-solving skills. Equipped with modern laboratories and dedicated faculty, we prepare students for careers in medicine, engineering, computer science, and research.</p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center"><i class="fas fa-flask text-teal mr-3"></i> State-of-the-art science laboratories</li>
+          <li class="flex items-center"><i class="fas fa-laptop-code text-teal mr-3"></i> Computer and technology integration</li>
+          <li class="flex items-center"><i class="fas fa-chart-line text-teal mr-3"></i> Mathematics excellence programs</li>
+          <li class="flex items-center"><i class="fas fa-robot text-teal mr-3"></i> Robotics and coding clubs</li>
+        </ul>
+        <div class="image-hover-zoom">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Students in science lab" class="rounded-xl w-full h-56 object-cover">
+        </div>
+      </div>
+
+      <!-- Arts & Social Sciences Pathway -->
+      <div class="pathway-card bg-white p-8 rounded-2xl shadow-soft">
+        <div class="text-center mb-6">
+          <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-red-50 text-maroon text-2xl mb-4">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Arts & Social Sciences</h3>
+          <p class="text-gray-600">Humanities, Languages, Creative Arts, and Social Studies</p>
+        </div>
+        <p class="mb-6 text-gray-700">This pathway nurtures creativity, communication, and critical analysis of human society. Students explore literature, history, geography, business, and the arts, developing into articulate leaders, entrepreneurs, and change-makers.</p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center"><i class="fas fa-book-open text-maroon mr-3"></i> Extensive library and literary resources</li>
+          <li class="flex items-center"><i class="fas fa-theater-masks text-maroon mr-3"></i> Drama, music, and fine arts programs</li>
+          <li class="flex items-center"><i class="fas fa-globe-africa text-maroon mr-3"></i> In-depth social studies and history</li>
+          <li class="flex items-center"><i class="fas fa-comments text-maroon mr-3"></i> Debate and public speaking clubs</li>
+        </ul>
+        <div class="image-hover-zoom">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Students in art class" class="rounded-xl w-full h-56 object-cover">
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-teal-gradient rounded-2xl p-10 text-white text-center">
+      <h3 class="text-3xl font-bold mb-4">Competency Based Education (CBE)</h3>
+      <p class="text-xl mb-6 max-w-3xl mx-auto">Our teaching methodology focuses on developing measurable competencies, ensuring students can apply knowledge in real-world situations. We assess skills, attitudes, and values, not just memorization.</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-10">
+        <div>
+          <div class="text-4xl font-bold mb-2">100%</div>
+          <p>Student-Centered Learning</p>
+        </div>
+        <div>
+          <div class="text-4xl font-bold mb-2">24/7</div>
+          <p>Access to Learning Resources</p>
+        </div>
+        <div>
+          <div class="text-4xl font-bold mb-2">360°</div>
+          <p>Holistic Development Focus</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Facilities Section -->
+<section id="facilities" class="section-padding bg-gray-50">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">Our Facilities</h2>
+      <div class="w-24 h-1 bg-maroon mx-auto mb-6"></div>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">We provide a safe, modern, and conducive environment for learning and personal growth, with facilities designed to support both academic and co-curricular excellence.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-home"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Boarding Facilities</h4>
+        <p class="text-gray-700">Separate, secure, and well-supervised hostels for boys and girls. Our boarding houses offer a home-like atmosphere with modern amenities, study areas, and recreational spaces.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-chalkboard-teacher"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Modern Classrooms</h4>
+        <p class="text-gray-700">Spacious, well-lit, and digitally-equipped classrooms that enhance interactive learning. Each room is designed to foster collaboration and engagement.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-flask"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Science Laboratories</h4>
+        <p class="text-gray-700">Fully-equipped laboratories for Physics, Chemistry, and Biology, allowing students to conduct experiments and develop practical scientific skills.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-book"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Library & Resource Center</h4>
+        <p class="text-gray-700">A comprehensive library with a vast collection of books, journals, and digital resources to support research and self-directed learning.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-futbol"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Sports & Recreation</h4>
+        <p class="text-gray-700">Extensive playing fields for football, athletics, netball, and other sports. We believe in physical fitness as a key component of holistic education.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-utensils"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Dining & Nutrition</h4>
+        <p class="text-gray-700">A clean, spacious dining hall serving balanced, nutritious meals prepared under strict hygiene standards to support students' health and energy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact & CTA Section -->
+<section id="contact" class="section-padding">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-12">
+      <!-- Contact Information -->
+      <div>
+        <h2 class="text-4xl font-bold mb-6">Get In Touch</h2>
+        <p class="text-lg text-gray-600 mb-10">We welcome inquiries from prospective students, parents, and guardians. Reach out to us for more information about admissions, programs, or to schedule a visit.</p>
+
+        <div class="space-y-8">
+          <div class="contact-info-item flex items-start">
+            <div class="bg-teal-50 p-3 rounded-lg mr-5">
+              <i class="fas fa-envelope text-teal text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-1">Email Address</h4>
+              <p class="text-gray-700">godoloosec2019@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-info-item flex items-start">
+            <div class="bg-teal-50 p-3 rounded-lg mr-5">
+              <i class="fas fa-phone-alt text-teal text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-1">Phone Number</h4>
+              <p class="text-gray-700">+254 721 819 626</p>
+            </div>
+          </div>
+          <div class="contact-info-item flex items-start">
+            <div class="bg-teal-50 p-3 rounded-lg mr-5">
+              <i class="fas fa-map-marker-alt text-teal text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-1">School Location</h4>
+              <p class="text-gray-700">Gwassi South, Homa Bay County, Kenya</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12">
+          <h3 class="text-2xl font-bold mb-6">Connect With Us</h3>
+          <div class="flex">
+            <a href="#" class="social-icon text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon text-white"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon text-white"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA & Enrollment Form -->
+      <div id="enroll" class="bg-gray-50 p-8 rounded-2xl shadow-soft">
+        <h3 class="text-3xl font-bold mb-2">Begin Your Journey</h3>
+        <p class="text-gray-600 mb-8">Take the first step towards a transformative educational experience. Request information or start your enrollment process today.</p>
+
+        <form id="enrollment-form" class="space-y-6">
+          <div>
+            <label for="name" class="block text-gray-700 mb-2">Full Name *</label>
+            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent" required>
+          </div>
+          <div>
+            <label for="phone" class="block text-gray-700 mb-2">Phone Number *</label>
+            <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent" required>
+          </div>
+          <div>
+            <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent">
+          </div>
+          <div>
+            <label for="interest" class="block text-gray-700 mb-2">Area of Interest</label>
+            <select id="interest" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent">
+              <option value="">Select Pathway</option>
+              <option value="stem">STEM (Sciences)</option>
+              <option value="arts">Arts & Social Sciences</option>
+              <option value="boarding">Boarding Information</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+          <div>
+            <label for="message" class="block text-gray-700 mb-2">Message</label>
+            <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-full">Submit Request</button>
+          <p class="text-sm text-gray-500 text-center mt-4">We'll contact you within 24 hours to discuss the next steps.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer py-12">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-4 gap-10 mb-10">
+      <div>
+        <div class="flex items-center mb-6">
+          <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-teal font-bold text-2xl mr-3">GO</div>
+          <div>
+            <h2 class="text-xl font-bold text-white">God Oloo Mixed</h2>
+            <p class="text-sm text-gray-300">Secondary School</p>
+          </div>
+        </div>
+        <p class="text-gray-300">Empowering minds and shaping futures through holistic education in Gwassi South, Homa Bay County, Kenya.</p>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold text-white mb-6">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="#home" class="text-gray-300 hover:text-white transition">Home</a></li>
+          <li><a href="#about" class="text-gray-300 hover:text-white transition">About Us</a></li>
+          <li><a href="#academics" class="text-gray-300 hover:text-white transition">Academics</a></li>
+          <li><a href="#facilities" class="text-gray-300 hover:text-white transition">Facilities</a></li>
+          <li><a href="#contact" class="text-gray-300 hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold text-white mb-6">Academics</h4>
+        <ul class="space-y-3">
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Competency Based Curriculum</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">STEM Pathway</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Arts & Social Sciences</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Examinations & Results</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Academic Calendar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold text-white mb-6">Admissions</h4>
+        <ul class="space-y-3">
+          <li><a href="#enroll" class="text-gray-300 hover:text-white transition">Enrollment Process</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Requirements</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Fee Structure</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Scholarships</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">School Tour</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
+      <p class="text-gray-300 text-center md:text-left mb-4 md:mb-0">&copy; <span id="current-year"></span> God Oloo Mixed Secondary School. All Rights Reserved.</p>
+      <div class="flex">
+        <a href="#" class="text-gray-300 hover:text-white mx-3">Privacy Policy</a>
+        <a href="#" class="text-gray-300 hover:text-white mx-3">Terms of Service</a>
+        <a href="#" class="text-gray-300 hover:text-white mx-3">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script>
+  // Mobile Menu Toggle
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileMenuButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+    mobileMenuButton.innerHTML = mobileMenu.classList.contains('hidden')
+            ? '<i class="fas fa-bars"></i>'
+            : '<i class="fas fa-times"></i>';
+  });
+
+  // Navbar scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 100) {
+      navbar.classList.add('nav-scrolled');
+    } else {
+      navbar.classList.remove('nav-scrolled');
+    }
+  });
+
+  // Smooth scrolling for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      if(targetId === '#') return;
+
+      const targetElement = document.querySelector(targetId);
+      if(targetElement) {
+        // Close mobile menu if open
+        mobileMenu.classList.add('hidden');
+        mobileMenuButton.innerHTML = '<i class="fas fa-bars"></i>';
+
+        window.scrollTo({
+          top: targetElement.offsetTop - 80,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+
+  // Form submission
+  const enrollmentForm = document.getElementById('enrollment-form');
+  enrollmentForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // Get form values
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
+    const email = document.getElementById('email').value;
+    const interest = document.getElementById('interest').value;
+
+    // Simple validation
+    if(name && phone) {
+      // In a real application, you would send this data to a server
+      // For demo purposes, we'll just show an alert
+      alert(`Thank you ${name}! Your enrollment request has been received. We will contact you at ${phone} shortly.`);
+      enrollmentForm.reset();
+    } else {
+      alert('Please fill in at least your name and phone number.');
+    }
+  });
+
+  // Set current year in footer
+  document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>God Oloo Mixed Secondary School | Holistic Excellence</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      color: #0a3d62;
+    }
+    .bg-teal-gradient {
+      background: linear-gradient(135deg, #0a3d62 0%, #1a6e8c 100%);
+    }
+    .bg-maroon {
+      background-color: #800000;
+    }
+    .text-teal {
+      color: #0a3d62;
+    }
+    .text-maroon {
+      color: #800000;
+    }
+    .border-maroon {
+      border-color: #800000;
+    }
+    .shadow-soft {
+      box-shadow: 0 10px 30px rgba(10, 61, 98, 0.08);
+    }
+    .btn-primary {
+      background: linear-gradient(to right, #0a3d62, #1a6e8c);
+      color: white;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      display: inline-block;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px rgba(10, 61, 98, 0.2);
+    }
+    .btn-secondary {
+      background-color: #800000;
+      color: white;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      display: inline-block;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .btn-secondary:hover {
+      background-color: #9a0000;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px rgba(128, 0, 0, 0.2);
+    }
+    .section-padding {
+      padding: 80px 0;
+    }
+    .hero-height {
+      min-height: 85vh;
+    }
+    .nav-scrolled {
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+    .image-hover-zoom {
+      overflow: hidden;
+      border-radius: 12px;
+    }
+    .image-hover-zoom img {
+      transition: transform 0.7s ease;
+    }
+    .image-hover-zoom:hover img {
+      transform: scale(1.05);
+    }
+    .pathway-card {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border-top: 4px solid #0a3d62;
+    }
+    .pathway-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(10, 61, 98, 0.15);
+    }
+    .facility-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: #0a3d62;
+      font-size: 1.8rem;
+    }
+    .contact-info-item {
+      transition: transform 0.3s ease;
+    }
+    .contact-info-item:hover {
+      transform: translateX(10px);
+    }
+    .footer {
+      background: linear-gradient(135deg, #0a3d62 0%, #083354 100%);
+      color: #f1f1f1;
+    }
+    .social-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      margin-right: 10px;
+      transition: all 0.3s ease;
+    }
+    .social-icon:hover {
+      background-color: #800000;
+      transform: translateY(-5px);
+    }
+    @media (max-width: 768px) {
+      .hero-height {
+        min-height: 70vh;
+      }
+      .section-padding {
+        padding: 60px 0;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white">
+<!-- Navigation -->
+<header class="fixed w-full z-50 transition-all duration-300" id="navbar">
+  <div class="container mx-auto px-6 py-4">
+    <div class="flex justify-between items-center">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 rounded-full bg-teal-gradient flex items-center justify-center text-white font-bold text-2xl mr-3">GO</div>
+        <div>
+          <h1 class="text-xl font-bold text-teal">God Oloo Mixed</h1>
+          <p class="text-xs text-gray-600">Secondary School</p>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#home" class="font-medium text-gray-700 hover:text-teal transition">Home</a>
+        <a href="#about" class="font-medium text-gray-700 hover:text-teal transition">About Us</a>
+        <a href="#academics" class="font-medium text-gray-700 hover:text-teal transition">Academics</a>
+        <a href="#facilities" class="font-medium text-gray-700 hover:text-teal transition">Facilities</a>
+        <a href="#contact" class="font-medium text-gray-700 hover:text-teal transition">Contact</a>
+        <a href="#enroll" class="btn-primary text-sm">Enroll Now</a>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <button id="mobile-menu-button" class="md:hidden text-teal text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div id="mobile-menu" class="md:hidden hidden mt-4 py-4 border-t border-gray-200">
+      <div class="flex flex-col space-y-4">
+        <a href="#home" class="font-medium text-gray-700 hover:text-teal transition">Home</a>
+        <a href="#about" class="font-medium text-gray-700 hover:text-teal transition">About Us</a>
+        <a href="#academics" class="font-medium text-gray-700 hover:text-teal transition">Academics</a>
+        <a href="#facilities" class="font-medium text-gray-700 hover:text-teal transition">Facilities</a>
+        <a href="#contact" class="font-medium text-gray-700 hover:text-teal transition">Contact</a>
+        <a href="#enroll" class="btn-primary text-sm inline-block text-center">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero-height flex items-center relative pt-20 overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <div class="absolute inset-0 bg-teal-gradient opacity-90"></div>
+    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="African students in a classroom" class="w-full h-full object-cover">
+  </div>
+  <div class="container mx-auto px-6 relative z-10 text-white">
+    <div class="max-w-3xl">
+      <h1 class="text-5xl font-bold mb-6 leading-tight">Empowering Minds, Shaping Futures at God Oloo Mixed Secondary School</h1>
+      <p class="text-xl mb-10 opacity-90">A premier institution in Gwassi South, Homa Bay County, Kenya, committed to holistic excellence and the development of future leaders.</p>
+      <a href="#enroll" class="btn-secondary">Enroll Now</a>
+    </div>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-white to-transparent"></div>
+</section>
+
+<!-- About Us Section -->
+<section id="about" class="section-padding bg-gray-50">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">About Our Institution</h2>
+      <div class="w-24 h-1 bg-maroon mx-auto mb-6"></div>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">Located in the heart of Gwassi South, Homa Bay County, we are a distinguished Mixed Day and Boarding school dedicated to nurturing academic prowess, moral integrity, and social responsibility.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="image-hover-zoom">
+        <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Students in discussion" class="rounded-2xl shadow-soft w-full">
+      </div>
+      <div>
+        <h3 class="text-3xl font-bold mb-6">Our Mission & Vision</h3>
+        <p class="mb-6 text-gray-700">We strive to provide a transformative educational experience that equips students with the knowledge, skills, and character needed to excel in a dynamic world. Our vision is to be the leading center of academic excellence and holistic development in the region.</p>
+        <div class="space-y-4">
+          <div class="flex items-start">
+            <div class="text-teal mr-4 mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+            <p><strong>C3 Classification:</strong> Recognized for our high standards in curriculum delivery and student performance.</p>
+          </div>
+          <div class="flex items-start">
+            <div class="text-teal mr-4 mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+            <p><strong>Competency Based Education (CBE):</strong> We focus on developing practical skills and competencies beyond theoretical knowledge.</p>
+          </div>
+          <div class="flex items-start">
+            <div class="text-teal mr-4 mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+            <p><strong>Holistic Approach:</strong> Balancing academics with co-curricular activities, leadership training, and community service.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Academic Excellence Section -->
+<section id="academics" class="section-padding">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">Academic Excellence</h2>
+      <div class="w-24 h-1 bg-maroon mx-auto mb-6"></div>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">Our curriculum is designed to cater to diverse talents and aspirations through two specialized pathways, ensuring every student finds their passion and purpose.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 mb-16">
+      <!-- STEM Pathway -->
+      <div class="pathway-card bg-white p-8 rounded-2xl shadow-soft">
+        <div class="text-center mb-6">
+          <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-blue-50 text-teal text-2xl mb-4">
+            <i class="fas fa-atom"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">STEM Pathway</h3>
+          <p class="text-gray-600">Science, Technology, Engineering, and Mathematics</p>
+        </div>
+        <p class="mb-6 text-gray-700">Our STEM program is designed to foster innovation, critical thinking, and problem-solving skills. Equipped with modern laboratories and dedicated faculty, we prepare students for careers in medicine, engineering, computer science, and research.</p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center"><i class="fas fa-flask text-teal mr-3"></i> State-of-the-art science laboratories</li>
+          <li class="flex items-center"><i class="fas fa-laptop-code text-teal mr-3"></i> Computer and technology integration</li>
+          <li class="flex items-center"><i class="fas fa-chart-line text-teal mr-3"></i> Mathematics excellence programs</li>
+          <li class="flex items-center"><i class="fas fa-robot text-teal mr-3"></i> Robotics and coding clubs</li>
+        </ul>
+        <div class="image-hover-zoom">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Students in science lab" class="rounded-xl w-full h-56 object-cover">
+        </div>
+      </div>
+
+      <!-- Arts & Social Sciences Pathway -->
+      <div class="pathway-card bg-white p-8 rounded-2xl shadow-soft">
+        <div class="text-center mb-6">
+          <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-red-50 text-maroon text-2xl mb-4">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Arts & Social Sciences</h3>
+          <p class="text-gray-600">Humanities, Languages, Creative Arts, and Social Studies</p>
+        </div>
+        <p class="mb-6 text-gray-700">This pathway nurtures creativity, communication, and critical analysis of human society. Students explore literature, history, geography, business, and the arts, developing into articulate leaders, entrepreneurs, and change-makers.</p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center"><i class="fas fa-book-open text-maroon mr-3"></i> Extensive library and literary resources</li>
+          <li class="flex items-center"><i class="fas fa-theater-masks text-maroon mr-3"></i> Drama, music, and fine arts programs</li>
+          <li class="flex items-center"><i class="fas fa-globe-africa text-maroon mr-3"></i> In-depth social studies and history</li>
+          <li class="flex items-center"><i class="fas fa-comments text-maroon mr-3"></i> Debate and public speaking clubs</li>
+        </ul>
+        <div class="image-hover-zoom">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Students in art class" class="rounded-xl w-full h-56 object-cover">
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-teal-gradient rounded-2xl p-10 text-white text-center">
+      <h3 class="text-3xl font-bold mb-4">Competency Based Education (CBE)</h3>
+      <p class="text-xl mb-6 max-w-3xl mx-auto">Our teaching methodology focuses on developing measurable competencies, ensuring students can apply knowledge in real-world situations. We assess skills, attitudes, and values, not just memorization.</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-10">
+        <div>
+          <div class="text-4xl font-bold mb-2">100%</div>
+          <p>Student-Centered Learning</p>
+        </div>
+        <div>
+          <div class="text-4xl font-bold mb-2">24/7</div>
+          <p>Access to Learning Resources</p>
+        </div>
+        <div>
+          <div class="text-4xl font-bold mb-2">360°</div>
+          <p>Holistic Development Focus</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Facilities Section -->
+<section id="facilities" class="section-padding bg-gray-50">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">Our Facilities</h2>
+      <div class="w-24 h-1 bg-maroon mx-auto mb-6"></div>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">We provide a safe, modern, and conducive environment for learning and personal growth, with facilities designed to support both academic and co-curricular excellence.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-home"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Boarding Facilities</h4>
+        <p class="text-gray-700">Separate, secure, and well-supervised hostels for boys and girls. Our boarding houses offer a home-like atmosphere with modern amenities, study areas, and recreational spaces.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-chalkboard-teacher"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Modern Classrooms</h4>
+        <p class="text-gray-700">Spacious, well-lit, and digitally-equipped classrooms that enhance interactive learning. Each room is designed to foster collaboration and engagement.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-flask"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Science Laboratories</h4>
+        <p class="text-gray-700">Fully-equipped laboratories for Physics, Chemistry, and Biology, allowing students to conduct experiments and develop practical scientific skills.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-book"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Library & Resource Center</h4>
+        <p class="text-gray-700">A comprehensive library with a vast collection of books, journals, and digital resources to support research and self-directed learning.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-futbol"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Sports & Recreation</h4>
+        <p class="text-gray-700">Extensive playing fields for football, athletics, netball, and other sports. We believe in physical fitness as a key component of holistic education.</p>
+      </div>
+      <div class="text-center">
+        <div class="facility-icon">
+          <i class="fas fa-utensils"></i>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Dining & Nutrition</h4>
+        <p class="text-gray-700">A clean, spacious dining hall serving balanced, nutritious meals prepared under strict hygiene standards to support students' health and energy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact & CTA Section -->
+<section id="contact" class="section-padding">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-12">
+      <!-- Contact Information -->
+      <div>
+        <h2 class="text-4xl font-bold mb-6">Get In Touch</h2>
+        <p class="text-lg text-gray-600 mb-10">We welcome inquiries from prospective students, parents, and guardians. Reach out to us for more information about admissions, programs, or to schedule a visit.</p>
+
+        <div class="space-y-8">
+          <div class="contact-info-item flex items-start">
+            <div class="bg-teal-50 p-3 rounded-lg mr-5">
+              <i class="fas fa-envelope text-teal text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-1">Email Address</h4>
+              <p class="text-gray-700">godoloosec2019@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-info-item flex items-start">
+            <div class="bg-teal-50 p-3 rounded-lg mr-5">
+              <i class="fas fa-phone-alt text-teal text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-1">Phone Number</h4>
+              <p class="text-gray-700">+254 721 819 626</p>
+            </div>
+          </div>
+          <div class="contact-info-item flex items-start">
+            <div class="bg-teal-50 p-3 rounded-lg mr-5">
+              <i class="fas fa-map-marker-alt text-teal text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-1">School Location</h4>
+              <p class="text-gray-700">Gwassi South, Homa Bay County, Kenya</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12">
+          <h3 class="text-2xl font-bold mb-6">Connect With Us</h3>
+          <div class="flex">
+            <a href="#" class="social-icon text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon text-white"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon text-white"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA & Enrollment Form -->
+      <div id="enroll" class="bg-gray-50 p-8 rounded-2xl shadow-soft">
+        <h3 class="text-3xl font-bold mb-2">Begin Your Journey</h3>
+        <p class="text-gray-600 mb-8">Take the first step towards a transformative educational experience. Request information or start your enrollment process today.</p>
+
+        <form id="enrollment-form" class="space-y-6">
+          <div>
+            <label for="name" class="block text-gray-700 mb-2">Full Name *</label>
+            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent" required>
+          </div>
+          <div>
+            <label for="phone" class="block text-gray-700 mb-2">Phone Number *</label>
+            <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent" required>
+          </div>
+          <div>
+            <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent">
+          </div>
+          <div>
+            <label for="interest" class="block text-gray-700 mb-2">Area of Interest</label>
+            <select id="interest" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent">
+              <option value="">Select Pathway</option>
+              <option value="stem">STEM (Sciences)</option>
+              <option value="arts">Arts & Social Sciences</option>
+              <option value="boarding">Boarding Information</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+          <div>
+            <label for="message" class="block text-gray-700 mb-2">Message</label>
+            <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-full">Submit Request</button>
+          <p class="text-sm text-gray-500 text-center mt-4">We'll contact you within 24 hours to discuss the next steps.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer py-12">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-4 gap-10 mb-10">
+      <div>
+        <div class="flex items-center mb-6">
+          <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-teal font-bold text-2xl mr-3">GO</div>
+          <div>
+            <h2 class="text-xl font-bold text-white">God Oloo Mixed</h2>
+            <p class="text-sm text-gray-300">Secondary School</p>
+          </div>
+        </div>
+        <p class="text-gray-300">Empowering minds and shaping futures through holistic education in Gwassi South, Homa Bay County, Kenya.</p>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold text-white mb-6">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="#home" class="text-gray-300 hover:text-white transition">Home</a></li>
+          <li><a href="#about" class="text-gray-300 hover:text-white transition">About Us</a></li>
+          <li><a href="#academics" class="text-gray-300 hover:text-white transition">Academics</a></li>
+          <li><a href="#facilities" class="text-gray-300 hover:text-white transition">Facilities</a></li>
+          <li><a href="#contact" class="text-gray-300 hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold text-white mb-6">Academics</h4>
+        <ul class="space-y-3">
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Competency Based Curriculum</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">STEM Pathway</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Arts & Social Sciences</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Examinations & Results</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Academic Calendar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold text-white mb-6">Admissions</h4>
+        <ul class="space-y-3">
+          <li><a href="#enroll" class="text-gray-300 hover:text-white transition">Enrollment Process</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Requirements</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Fee Structure</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">Scholarships</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition">School Tour</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
+      <p class="text-gray-300 text-center md:text-left mb-4 md:mb-0">&copy; <span id="current-year"></span> God Oloo Mixed Secondary School. All Rights Reserved.</p>
+      <div class="flex">
+        <a href="#" class="text-gray-300 hover:text-white mx-3">Privacy Policy</a>
+        <a href="#" class="text-gray-300 hover:text-white mx-3">Terms of Service</a>
+        <a href="#" class="text-gray-300 hover:text-white mx-3">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script>
+  // Mobile Menu Toggle
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileMenuButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+    mobileMenuButton.innerHTML = mobileMenu.classList.contains('hidden')
+            ? '<i class="fas fa-bars"></i>'
+            : '<i class="fas fa-times"></i>';
+  });
+
+  // Navbar scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 100) {
+      navbar.classList.add('nav-scrolled');
+    } else {
+      navbar.classList.remove('nav-scrolled');
+    }
+  });
+
+  // Smooth scrolling for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      if(targetId === '#') return;
+
+      const targetElement = document.querySelector(targetId);
+      if(targetElement) {
+        // Close mobile menu if open
+        mobileMenu.classList.add('hidden');
+        mobileMenuButton.innerHTML = '<i class="fas fa-bars"></i>';
+
+        window.scrollTo({
+          top: targetElement.offsetTop - 80,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+
+  // Form submission
+  const enrollmentForm = document.getElementById('enrollment-form');
+  enrollmentForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // Get form values
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
+    const email = document.getElementById('email').value;
+    const interest = document.getElementById('interest').value;
+
+    // Simple validation
+    if(name && phone) {
+      // In a real application, you would send this data to a server
+      // For demo purposes, we'll just show an alert
+      alert(`Thank you ${name}! Your enrollment request has been received. We will contact you at ${phone} shortly.`);
+      enrollmentForm.reset();
+    } else {
+      alert('Please fill in at least your name and phone number.');
+    }
+  });
+
+  // Set current year in footer
+  document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
